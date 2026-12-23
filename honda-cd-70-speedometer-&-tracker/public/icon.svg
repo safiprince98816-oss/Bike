@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#090A0C"/>
+  <!-- Outer bezel -->
+  <circle cx="256" cy="256" r="196" fill="#171B22" stroke="#343B48" stroke-width="10"/>
+  <!-- Dial face -->
+  <circle cx="256" cy="256" r="174" fill="#0E1014"/>
+  <!-- Track arc -->
+  <path d="M 136.5 344 A 150 150 0 1 1 375.5 344" fill="none" stroke="#232833" stroke-width="18" stroke-linecap="round"/>
+  <!-- Red danger zone arc -->
+  <path d="M 358 147 A 150 150 0 0 1 375.5 344" fill="none" stroke="#D91F26" stroke-width="18" stroke-linecap="round"/>
+  <!-- Active amber speed arc -->
+  <path d="M 136.5 344 A 150 150 0 0 1 318 119" fill="none" stroke="#E5A00D" stroke-width="12" stroke-linecap="round"/>
+  <!-- Major ticks -->
+  <g stroke="#F5F7FA" stroke-width="8" stroke-linecap="round">
+    <line x1="156" y1="330" x2="178" y2="314"/>
+    <line x1="126" y1="256" x2="152" y2="256"/>
+    <line x1="156" y1="182" x2="178" y2="198"/>
+    <line x1="256" y1="122" x2="256" y2="148"/>
+    <line x1="334" y1="198" x2="356" y2="182" stroke="#D91F26"/>
+    <line x1="360" y1="256" x2="386" y2="256" stroke="#D91F26"/>
+    <line x1="334" y1="314" x2="356" y2="330" stroke="#D91F26"/>
+  </g>
+  <!-- CD 70 stamp -->
+  <text x="256" y="206" text-anchor="middle" fill="#D91F26" font-family="Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="4">CD 70</text>
+  <!-- Digital odometer window -->
+  <rect x="190" y="318" width="132" height="36" rx="6" fill="#07080A" stroke="#2E3440" stroke-width="3"/>
+  <rect x="294" y="321" width="25" height="30" rx="3" fill="#D91F26"/>
+  <rect x="206" y="332" width="12" height="8" rx="1" fill="#F5F7FA"/>
+  <rect x="228" y="332" width="12" height="8" rx="1" fill="#F5F7FA"/>
+  <rect x="250" y="332" width="12" height="8" rx="1" fill="#F5F7FA"/>
+  <rect x="272" y="332" width="12" height="8" rx="1" fill="#F5F7FA"/>
+  <!-- Red speedometer needle -->
+  <g transform="rotate(36 256 256)">
+    <polygon points="246,266 266,266 259,112 253,112" fill="#D91F26"/>
+    <polygon points="247,256 265,256 260,296 252,296" fill="#232730"/>
+  </g>
+  <!-- Center hub -->
+  <circle cx="256" cy="256" r="24" fill="#181B22" stroke="#475467" stroke-width="5"/>
+  <circle cx="256" cy="256" r="10" fill="#CBD2DC"/>
+</svg>

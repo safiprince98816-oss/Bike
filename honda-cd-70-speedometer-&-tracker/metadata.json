@@ -1,0 +1,6 @@
+{
+  "name": "Honda CD 70 Speedometer & Tracker",
+  "description": "Real-time GPS speedometer, trip logger, fuel economy calculator, and maintenance schedule built for the Honda CD 70.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
